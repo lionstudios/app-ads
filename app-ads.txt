@@ -1,5 +1,5 @@
 OWNERDOMAIN=lionstudios.cc
-#last updated: 12/7/26 1030AM MST
+#last updated: 12/17/26 1030AM MST
 
 #a4g
 a4g.com, 13867, DIRECT
@@ -10266,6 +10266,7 @@ rubiconproject.com, 28409, RESELLER, 0bfd66d529a55807
 
 #liftoff
 vungle.com,5f064bf93191d60018f0fd5a,DIRECT,c107d686becd2d77
+liftoff.ai,5f064bf93191d60018f0fd5a,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
 Media.net,8CU12AQ1Y,RESELLER
@@ -10739,6 +10740,20 @@ triplelift.com,14826,RESELLER,6c33edb13117fd86
 ushareit.com,LCc6b8b1c8aca38e6f,RESELLER
 verve.com,1007302,RESELLER,0c8f5958fc2d6282
 visiblemeasures.com,1090,RESELLER
+thunder-monetize.com,8888198173,RESELLER
+pubmatic.com,168363,RESELLER,5d62403b186f2ace
+rubiconproject.com,26958,RESELLER,0bfd66d529a55807
+openx.com,564972066,RESELLER,6a698e2ec38604c6
+improvedigital.com,2505,RESELLER
+indexexchange.com, 219174, RESELLER, 50b1c356f2c5c8fc
+themediagrid.com,WS2D8N,RESELLER,9fac4a4a87c2a44f
+sharethrough.com,5026,RESELLER,d53b998a7bd4ecd2
+smartadserver.com,5026,RESELLER,060d053dcf45cbf3
+triplelift.com,14740,RESELLER,6c33edb13117fd86
+media.net,8CAOK5V3Y,RESELLER,818f58666cabc936
+freewheel.tv,548888-r-524565,RESELLER,74e8e47458f74754
+freewheel.tv,548888-r-523319,RESELLER,74e8e47458f74754
+freewheel.tv,sg1332502,RESELLER,74e8e47458f74754
 
 #loopme
 loopme.com, 14819, DIRECT, 6c8d5f95897a5a3b
